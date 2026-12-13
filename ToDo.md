@@ -105,10 +105,10 @@ paper-study-app/
 
 ## 5. 단계별 ToDo 체크리스트 (Concept.md Phase 매핑)
 
-### ✅ Phase 0 — 저널 화이트리스트  *(스캐폴드에 기본 9종 포함)*
+### ✅ Phase 0 — 저널 화이트리스트  *(에너지저장/소재/화학 25종으로 확장 완료)*
 - [x] IF>15 저널 시드(Nature, Nature Energy, Adv. Energy Materials 등)
-- [ ] **관심 분야에 맞게 저널 20~30종으로 확장** (`backend/app/seed.py` 수정)
-- [ ] 각 저널 IF 값 최신 JCR로 검증 (현재는 예시값)
+- [x] **관심 분야에 맞게 저널 20~30종으로 확장** (`backend/app/seed.py` 수정, ESSL=에너지저장/배터리/소재/화학 기준 25종)
+- [ ] 각 저널 IF 값 최신 JCR로 검증 (현재는 AI 추정 참고값 — 기관 라이선스로 실제 JCR 수치 확인 필요)
 
 ### ✅ Phase 1 — 수집 파이프라인  *(OpenAlex 동작 구현됨)*
 - [x] OpenAlex ISSN→source 해석 + 최근 출판분 수집 + DOI 중복제거
